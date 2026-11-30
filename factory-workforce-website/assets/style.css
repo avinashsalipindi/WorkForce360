@@ -269,3 +269,5 @@ h1{font:800 30px/1.15 var(--fd);letter-spacing:-.02em}h2{font:700 18px/1.25 var(
 
 .cal [data-a]{cursor:pointer;transition:transform .12s,filter .12s}.cal [data-a]:hover{transform:scale(1.06);filter:brightness(1.08)}
 .dmg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dmb{border:0;border-radius:12px;padding:14px 10px;background:var(--c);color:#fff;font:700 15px var(--fd);cursor:pointer;box-shadow:0 8px 16px -10px var(--c);transition:transform .12s}.dmb:hover{transform:translateY(-2px)}
+
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:640px;margin:14px auto 0}.wgrid .dmb{padding:16px 10px;font-size:16px}.wgrid .dmb.on{outline:3px solid #0B2E36;outline-offset:3px}@media(max-width:560px){.wgrid{grid-template-columns:1fr 1fr;gap:10px}.wgrid .dmb{padding:14px 8px;font-size:15px}}
